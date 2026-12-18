@@ -1,2 +1,0 @@
-# auto-dashboard
-Automatic Dashboard
