@@ -4,10 +4,10 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": ["frontend", "http", "lovelace"],
-  "documentation": "https://github.com/OWNER/auto-dashboard",
+  "documentation": "https://github.com/yorant/auto-dashboard",
   "integration_type": "service",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/OWNER/auto-dashboard/issues",
+  "issue_tracker": "https://github.com/yorant/auto-dashboard/issues",
   "requirements": [],
   "version": "1.0.0"
 }
