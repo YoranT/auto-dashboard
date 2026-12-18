@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Auto Dashboard",
+        "description": "Maakt een dashboard dat zichzelf opbouwt uit je verdiepingen, ruimtes en entiteiten. Verborgen entiteiten worden nooit getoond.",
+        "data": {
+          "title": "Naam in de zijbalk",
+          "icon": "Icoon",
+          "url_path": "Webadres (moet een streepje bevatten, bijv. huis-auto)",
+          "show_in_sidebar": "Tonen in de zijbalk",
+          "require_admin": "Alleen voor beheerders"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Gebruik kleine letters/cijfers met minstens één streepje, bijv. huis-auto.",
+      "url_in_use": "Dit adres is al in gebruik."
+    },
+    "abort": {
+      "already_configured": "Er bestaat al een Auto Dashboard op dit adres."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Auto Dashboard",
+        "data": {
+          "title": "Naam in de zijbalk",
+          "icon": "Icoon",
+          "show_in_sidebar": "Tonen in de zijbalk",
+          "require_admin": "Alleen voor beheerders",
+          "favorite_label": "Label voor favorieten (komma-gescheiden)",
+          "exclude_label": "Label om entiteiten/apparaten te verbergen",
+          "hide_areas": "Ruimtes verbergen",
+          "exclude_entities": "Losse entiteiten verbergen",
+          "hide_views": "Tabbladen verbergen",
+          "max_columns": "Maximaal aantal kolommen",
+          "navbar": "Navigatiebalk (navbar-card)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "views": {
+      "options": {
+        "home": "Home",
+        "rooms": "Ruimtes",
+        "media": "Media",
+        "climate": "Klimaat",
+        "energy": "Energie",
+        "security": "Beveiliging",
+        "other": "Overig"
+      }
+    },
+    "navbar": {
+      "options": {
+        "auto": "Automatisch (als navbar-card geïnstalleerd is)",
+        "on": "Aan",
+        "off": "Uit"
+      }
+    }
+  }
+}

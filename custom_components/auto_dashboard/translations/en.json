@@ -1,0 +1,64 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Auto Dashboard",
+        "description": "Creates a dashboard that builds itself from your floors, areas and entities. Hidden entities are never shown.",
+        "data": {
+          "title": "Sidebar title",
+          "icon": "Icon",
+          "url_path": "URL path (must contain a hyphen, e.g. home-auto)",
+          "show_in_sidebar": "Show in sidebar",
+          "require_admin": "Admins only"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Use lowercase letters/digits with at least one hyphen, e.g. home-auto.",
+      "url_in_use": "This URL is already in use."
+    },
+    "abort": {
+      "already_configured": "An Auto Dashboard already exists at this URL."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Auto Dashboard",
+        "data": {
+          "title": "Sidebar title",
+          "icon": "Icon",
+          "show_in_sidebar": "Show in sidebar",
+          "require_admin": "Admins only",
+          "favorite_label": "Favorites label (comma separated)",
+          "exclude_label": "Label that hides entities/devices",
+          "hide_areas": "Hide areas",
+          "exclude_entities": "Hide individual entities",
+          "hide_views": "Hide views",
+          "max_columns": "Maximum columns",
+          "navbar": "Navigation bar (navbar-card)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "views": {
+      "options": {
+        "home": "Home",
+        "rooms": "Rooms",
+        "media": "Media",
+        "climate": "Climate",
+        "energy": "Energy",
+        "security": "Security",
+        "other": "Other"
+      }
+    },
+    "navbar": {
+      "options": {
+        "auto": "Automatic (if navbar-card is installed)",
+        "on": "On",
+        "off": "Off"
+      }
+    }
+  }
+}

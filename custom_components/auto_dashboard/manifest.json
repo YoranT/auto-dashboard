@@ -1,0 +1,13 @@
+{
+  "domain": "auto_dashboard",
+  "name": "Auto Dashboard",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "lovelace"],
+  "documentation": "https://github.com/OWNER/auto-dashboard",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/OWNER/auto-dashboard/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
